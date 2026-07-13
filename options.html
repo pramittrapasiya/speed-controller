@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Speed Master Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="options-shell">
+      <header>
+        <p class="eyebrow">YouTube Speed Master</p>
+        <h1>Options</h1>
+      </header>
+
+      <form id="optionsForm" class="settings-card">
+        <div class="field-grid">
+          <label>
+            <span>Default playback speed</span>
+            <input id="defaultSpeed" type="number" min="0.1" max="16" step="0.01">
+          </label>
+
+          <label>
+            <span>Maximum allowed speed</span>
+            <input id="maxSpeed" type="number" min="0.1" max="16" step="0.01">
+          </label>
+
+          <label>
+            <span>Step increment</span>
+            <input id="stepIncrement" type="number" min="0.01" max="4" step="0.01">
+          </label>
+        </div>
+
+        <section class="toggle-list">
+          <label class="toggle-row">
+            <span>Keyboard shortcuts</span>
+            <input id="keyboardShortcutsEnabled" type="checkbox">
+          </label>
+
+          <label class="toggle-row">
+            <span>Floating overlay</span>
+            <input id="floatingOverlayEnabled" type="checkbox">
+          </label>
+
+          <label class="toggle-row">
+            <span>Auto restore speed</span>
+            <input id="autoRestoreEnabled" type="checkbox">
+          </label>
+        </section>
+
+        <div class="actions">
+          <button id="restoreDefaultsButton" class="secondary-button" type="button">Restore Defaults</button>
+          <button class="primary-button" type="submit">Save Options</button>
+        </div>
+      </form>
+
+      <p id="saveStatus" class="save-status" aria-live="polite"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
