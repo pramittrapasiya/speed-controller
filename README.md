@@ -1,4 +1,4 @@
-# YouTube Speed Master
+# Speed Controller
 
 A production-ready Chrome Extension for precise playback speed control on **YouTube videos**, **YouTube Shorts**, and **Instagram Reels**. Built with Manifest V3, vanilla JavaScript, HTML, CSS, and Chrome Extension APIs only — no frameworks, no dependencies.
 
